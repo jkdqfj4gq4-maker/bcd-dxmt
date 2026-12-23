@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: rig-macos-15-small
     env:
       TAG_NAME: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.target_tag || github.ref_name }}
     steps:
